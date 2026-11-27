@@ -72,13 +72,13 @@ Audio Frequency Generator 是一个基于浏览器 Web Audio API 实现的音频
 1. 克隆项目：
 
    ```bash
-   git clone https://github.com/YOUR_USERNAME/audio-frequency-generator.git
+   git clone https://github.com/1506085843/Audio-Frequency-Generator.git
    ```
 
 2. 进入项目目录：
 
    ```bash
-   cd audio-frequency-generator
+   cd Audio-Frequency-Generator
    ```
 
 3. 使用 Chrome、Edge 等现代浏览器打开 `index.html` 即可使用。
@@ -91,7 +91,7 @@ Audio Frequency Generator 是一个基于浏览器 Web Audio API 实现的音频
 
 在线体验地址：
 
-[Audio Frequency Generator](https://YOUR_USERNAME.github.io/audio-frequency-generator/)
+[Audio Frequency Generator](https://1506085843.github.io/Audio-Frequency-Generator/)
 
 ## 📸 项目截图
 
@@ -179,13 +179,13 @@ No installation or build process is required.
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/YOUR_USERNAME/audio-frequency-generator.git
+   git clone https://github.com/1506085843/Audio-Frequency-Generator.git
    ```
 
 2. Navigate to the project directory:
 
    ```bash
-   cd audio-frequency-generator
+   cd Audio-Frequency-Generator
    ```
 
 3. Open `index.html` in a modern web browser such as Chrome or Edge.
@@ -198,7 +198,7 @@ This project can be deployed for free using GitHub Pages.
 
 Live Demo:
 
-[Audio Frequency Generator](https://YOUR_USERNAME.github.io/audio-frequency-generator/)
+[Audio Frequency Generator](https://1506085843.github.io/Audio-Frequency-Generator/)
 
 ## 📸 Screenshots
 
